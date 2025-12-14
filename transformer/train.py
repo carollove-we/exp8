@@ -79,6 +79,8 @@ else:
 
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
+N_enc=4
+N_dec=5
 
 def seq_padding(X, padding=0):
     """
@@ -193,7 +195,7 @@ class PrepareData:
             # paddings: batch, batch_size, batch_MaxLength
             batch_cn = seq_padding(batch_cn)
             batch_en = seq_padding(batch_en)
-            batches.append(Batch(batch_en, batch_cn))
+            batches.append(Batch(batch_cn, batch_en))
             #!!! 'Batch' Class is called here but defined in later section.
         return batches
 
@@ -480,7 +482,7 @@ class Generator(nn.Module):
         return F.log_softmax(self.proj(x), dim=-1)
 
 
-def make_model(src_vocab, tgt_vocab, N=6, d_model=512, d_ff=2048, h=8, dropout=0.1):
+def make_model(src_vocab, tgt_vocab, N_enc=4, N_dec=5, d_model=512, d_ff=2048, h=8, dropout=0.1):
     c = copy.deepcopy
     #  Attention
     attn = MultiHeadedAttention(h, d_model).to(DEVICE)
@@ -491,9 +493,9 @@ def make_model(src_vocab, tgt_vocab, N=6, d_model=512, d_ff=2048, h=8, dropout=0
     #  Transformer
     model = Transformer(
         Encoder(EncoderLayer(d_model, c(attn), c(ff),
-                             dropout).to(DEVICE), N).to(DEVICE),
+                             dropout).to(DEVICE), N_enc).to(DEVICE),
         Decoder(DecoderLayer(d_model, c(attn), c(attn),
-                             c(ff), dropout).to(DEVICE), N).to(DEVICE),
+                             c(ff), dropout).to(DEVICE), N_dec).to(DEVICE),
         nn.Sequential(Embeddings(d_model, src_vocab).to(DEVICE), c(position)),
         nn.Sequential(Embeddings(d_model, tgt_vocab).to(DEVICE), c(position)),
         Generator(d_model, tgt_vocab)).to(DEVICE)
@@ -645,8 +647,8 @@ def train(data, model, criterion, optimizer):
 
 # Step 1: Data Preprocessing
 data = PrepareData(TRAIN_FILE, DEV_FILE)
-src_vocab = len(data.en_word_dict)
-tgt_vocab = len(data.cn_word_dict)
+src_vocab = len(data.cn_word_dict)
+tgt_vocab = len(data.en_word_dict)
 print(src_vocab, tgt_vocab)
 
 print(f"src_vocab {src_vocab}")
@@ -659,7 +661,8 @@ print(f"tgt_vocab {tgt_vocab}")
 model = make_model(
     src_vocab,
     tgt_vocab,
-    LAYERS,
+    N_enc,
+    N_dec,
     D_MODEL,
     D_FF,
     H_NUM,
@@ -711,10 +714,10 @@ def evaluate(data, model):
     """
     Make prediction with trained model, and print results.
     """
-    np.random.seed(20)
+    
     with torch.no_grad():
         #  pick some random sentences from dev data.
-        for i in np.random.randint(len(data.dev_en), size=10):
+        for i in range(100,120):
             # Print English sentence
             en_sent = " ".join([data.en_index_dict[w] for w in data.dev_en[i]])
             print("\n" + en_sent)
@@ -744,13 +747,36 @@ def evaluate(data, model):
             print("translation: {}".format(" ".join(translation)))
 
 
+#chinese to English Translations
+def evaluate_cn_to_en(data, model):
+    with torch.no_grad():
+        for i in range(100, 120): 
+            if i >= len(data.dev_cn): break
+            cn_sent = " ".join([data.cn_index_dict[w] for w in data.dev_cn[i]])
+            print("\nSource (CN): " + cn_sent)
+            en_sent = " ".join([data.en_index_dict[w] for w in data.dev_en[i]])
+            print("Target (EN): " + en_sent)
+            src = torch.from_numpy(np.array(data.dev_cn[i])).long().to(DEVICE)
+            src = src.unsqueeze(0)
+            src_mask = (src != 0).unsqueeze(-2)
+            out = greedy_decode(
+                model, src, src_mask, max_len=MAX_LENGTH, start_symbol=data.en_word_dict["BOS"])
+            translation = []
+            for j in range(1, out.size(1)):
+                # 使用英文索引字典 data.en_index_dict
+                sym = data.en_index_dict[out[0, j].item()]
+                if sym != 'EOS':
+                    translation.append(sym)
+                else:
+                    break
+            print("Translation: {}".format(" ".join(translation)))
 # **English to Chinese Translator**
 
 # Predition
 model.load_state_dict(torch.load(SAVE_FILE))
 print(">>>>>>> start evaluate")
 evaluate_start = time.time()
-evaluate(data, model)
+evaluate_cn_to_en(data, model)
 print(
     f"<<<<<<< finished evaluate, cost {time.time()-evaluate_start:.4f} seconds")
 

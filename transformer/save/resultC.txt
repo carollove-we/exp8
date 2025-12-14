@@ -1,0 +1,84 @@
+>>>>> current best loss: 0.039960917085409164
+<<<<<<< finished train, cost 1682.3258 seconds
+>>>>>>> start evaluate
+
+BOS you have nice skin . EOS
+BOS 你 的 皮 膚 真 好 。 EOS
+translation: 你 的 皮 膚 真 好 。
+
+BOS you 're UNK correct . EOS
+BOS 你 部 分 正 确 。 EOS
+translation: 你 部 分 正 确 。
+
+BOS everyone admired his courage . EOS
+BOS 每 個 人 都 佩 服 他 的 勇 氣 。 EOS
+translation: 每 個 人 都 佩 服 他 的 勇 氣 。
+
+BOS what time is it ? EOS
+BOS 几 点 了 ？ EOS
+translation: 几 点 了 ？
+
+BOS i 'm free tonight . EOS
+BOS 我 今 晚 有 空 。 EOS
+translation: 我 今 晚 有 空 。
+
+BOS here is your book . EOS
+BOS 這 是 你 的 書 。 EOS
+translation: 這 是 你 的 書 。
+
+BOS they are at lunch . EOS
+BOS 他 们 在 吃 午 饭 。 EOS
+translation: 他 们 在 吃 午 饭 。
+
+BOS this chair is UNK . EOS
+BOS 這 把 椅 子 很 UNK 。 EOS
+translation: 這 把 椅 子 很 好 。
+
+BOS it 's pretty heavy . EOS
+BOS 它 真 重 。 EOS
+translation: 它 真 重 。
+
+BOS many attended his funeral . EOS
+BOS 很 多 人 都 参 加 了 他 的 葬 礼 。 EOS
+translation: 很 多 人 都 参 加 了 他 的 葬 礼 。
+
+BOS training will be provided . EOS
+BOS 会 有 训 练 。 EOS
+translation: 会 有 训 练 。
+
+BOS someone is watching you . EOS
+BOS 有 人 在 看 著 你 。 EOS
+translation: 有 人 在 看 著 你 。
+
+BOS i slapped his face . EOS
+BOS 我 摑 了 他 的 臉 。 EOS
+translation: 我 摑 了 他 的 臉 。
+
+BOS i like UNK music . EOS
+BOS 我 喜 歡 流 行 音 樂 。 EOS
+translation: 我 喜 歡 音 樂 。
+
+BOS tom had no children . EOS
+BOS T o m 沒 有 孩 子 。 EOS
+translation: T o m 沒 有 孩 子 。
+
+BOS please lock the door . EOS
+BOS 請 把 門 鎖 上 。 EOS
+translation: 請 把 門 鎖 上 。
+
+BOS tom has calmed down . EOS
+BOS 汤 姆 冷 静 下 来 了 。 EOS
+translation: 汤 姆 冷 静 下 来 了 。
+
+BOS please speak more loudly . EOS
+BOS 請 說 大 聲 一 點 兒 。 EOS
+translation: 請 說 大 聲 一 點 兒 。
+
+BOS keep next sunday free . EOS
+BOS 把 下 周 日 空 出 来 。 EOS
+translation: 把 下 周 日 空 出 来 。
+
+BOS i made a mistake . EOS
+BOS 我 犯 了 一 個 錯 。 EOS
+translation: 我 犯 了 一 個 錯 。
+<<<<<<< finished evaluate, cost 9.3078 seconds

@@ -1,0 +1,27 @@
+BOS 紐 約 的 天 氣 如 何 ? EOS
+translation: 纽 约 的 天 气 怎 么 样 室 ？
+
+BOS let 's go to a movie . EOS
+BOS 讓 我 們 去 看 電 影 。 EOS
+translation: 要 去 看 一 台 时 。
+
+BOS come on ! give me a chance . EOS
+BOS 来 嘛 ！ 给 我 个 机 会 。 EOS
+translation: 来 ！ 我 给 我 点 吧 。
+
+BOS she is a good UNK . EOS
+BOS 她 是 一 個 很 好 的 舞 者 。 EOS
+translation: 她 是 一 個 好 的 。
+
+BOS some of them seem to be too difficult . EOS
+BOS 其 中 一 些 似 乎 太 难 了 。 EOS
+translation: 看 他 們 的 視 為 無 理 所 安 。
+
+BOS my parents usually speak to each other in french , even though my mother is a native english speaker . EOS
+BOS 我 父 母 通 常 用 法 语 对 话 ， 即 使 我 母 亲 的 母 语 是 英 语 。 EOS
+translation: 我 的 父 母 通 常 和 我 的 英 语 生 日 语 。
+
+BOS hurry up , or you will miss the train . EOS
+BOS 快 点 ， 不 然 你 就 要 错 过 火 车 了 。 EOS
+translation: 快 點 ， 請 你 錯 過 了 火 車 。
+<<<<<<< finished evaluate, cost 5.6723 seconds
