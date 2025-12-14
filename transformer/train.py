@@ -667,15 +667,6 @@ model = make_model(
 )
 print(model)
 # Step 3: Training model
-print(">>>>>>> start train")
-train_start = time.time()
-criterion = LabelSmoothing(tgt_vocab, padding_idx=0, smoothing=0.0)
-optimizer = NoamOpt(D_MODEL, 1, 2000, torch.optim.Adam(
-    model.parameters(), lr=0, betas=(0.9, 0.98), eps=1e-9))
-
-train(data, model, criterion, optimizer)
-print(f"<<<<<<< finished train, cost {time.time()-train_start:.4f} seconds")
-
 
 # %% 6. Prediction with English-to-Chinese Translator
 
@@ -747,7 +738,7 @@ def evaluate(data, model):
 # **English to Chinese Translator**
 
 # Predition
-model.load_state_dict(torch.load(SAVE_FILE))
+model.load_state_dict(torch.load("transformer/pretrain/pretrain_model.pt"))
 print(">>>>>>> start evaluate")
 evaluate_start = time.time()
 evaluate(data, model)
