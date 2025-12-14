@@ -1,0 +1,84 @@
+>>>>> current best loss: 0.04994111508131027
+<<<<<<< finished train, cost 1578.5617 seconds
+>>>>>>> start evaluate
+
+Source (CN): BOS 你 的 皮 膚 真 好 。 EOS
+Target (EN): BOS you have nice skin . EOS
+Translation: you have nice skin .
+
+Source (CN): BOS 你 部 分 正 确 。 EOS
+Target (EN): BOS you 're UNK correct . EOS
+Translation: you 're absolutely right .
+
+Source (CN): BOS 每 個 人 都 佩 服 他 的 勇 氣 。 EOS
+Target (EN): BOS everyone admired his courage . EOS
+Translation: everyone admired his courage .
+
+Source (CN): BOS 几 点 了 ？ EOS
+Target (EN): BOS what time is it ? EOS
+Translation: what time is it ?
+
+Source (CN): BOS 我 今 晚 有 空 。 EOS
+Target (EN): BOS i 'm free tonight . EOS
+Translation: i 'm free tonight .
+
+Source (CN): BOS 這 是 你 的 書 。 EOS
+Target (EN): BOS here is your book . EOS
+Translation: here is your book .
+
+Source (CN): BOS 他 们 在 吃 午 饭 。 EOS
+Target (EN): BOS they are at lunch . EOS
+Translation: they are at lunch .
+
+Source (CN): BOS 這 把 椅 子 很 UNK 。 EOS
+Target (EN): BOS this chair is UNK . EOS
+Translation: this chair is very turned .
+
+Source (CN): BOS 它 真 重 。 EOS
+Target (EN): BOS it 's pretty heavy . EOS
+Translation: it 's pretty heavy .
+
+Source (CN): BOS 很 多 人 都 参 加 了 他 的 葬 礼 。 EOS
+Target (EN): BOS many attended his funeral . EOS
+Translation: many attended his funeral .
+
+Source (CN): BOS 会 有 训 练 。 EOS
+Target (EN): BOS training will be provided . EOS
+Translation: training will be provided .
+
+Source (CN): BOS 有 人 在 看 著 你 。 EOS
+Target (EN): BOS someone is watching you . EOS
+Translation: someone is watching you .
+
+Source (CN): BOS 我 摑 了 他 的 臉 。 EOS
+Target (EN): BOS i slapped his face . EOS
+Translation: i slapped his face .
+
+Source (CN): BOS 我 喜 歡 流 行 音 樂 。 EOS
+Target (EN): BOS i like UNK music . EOS
+Translation: i like music .
+
+Source (CN): BOS T o m 沒 有 孩 子 。 EOS
+Target (EN): BOS tom had no children . EOS
+Translation: tom had no children .
+
+Source (CN): BOS 請 把 門 鎖 上 。 EOS
+Target (EN): BOS please lock the door . EOS
+Translation: please lock the door .
+
+Source (CN): BOS 汤 姆 冷 静 下 来 了 。 EOS
+Target (EN): BOS tom has calmed down . EOS
+Translation: tom has calmed down .
+
+Source (CN): BOS 請 說 大 聲 一 點 兒 。 EOS
+Target (EN): BOS please speak more loudly . EOS
+Translation: please speak more loudly .
+
+Source (CN): BOS 把 下 周 日 空 出 来 。 EOS
+Target (EN): BOS keep next sunday free . EOS
+Translation: keep next sunday free .
+
+Source (CN): BOS 我 犯 了 一 個 錯 。 EOS
+Target (EN): BOS i made a mistake . EOS
+Translation: i made a mistake .
+<<<<<<< finished evaluate, cost 10.4364 seconds
