@@ -1,0 +1,44 @@
+>>>>> current best loss: 0.04799746721982956
+<<<<<<< finished train, cost 2022.4099 seconds
+>>>>>>> start evaluate
+
+BOS i 've changed my website 's layout . EOS
+BOS 我 改 了 一 下 我 的 网 站 的 布 局 。 EOS
+translation: 我 改 了 一 下 我 网 站 的 版 面 设 计 。
+
+BOS he brought back several UNK . EOS
+BOS 他 帶 回 了 一 些 紀 念 品 。 EOS
+translation: 他 帶 回 了 一 些 紀 念 品 。
+
+BOS he is very angry . EOS
+BOS 他 非 常 生 气 。 EOS
+translation: 他 非 常 生 气 。
+
+BOS how 's the weather in new york ? EOS
+BOS 紐 約 的 天 氣 如 何 ? EOS
+translation: 紐 約 的 天 氣 如 何 ?
+
+BOS let 's go to a movie . EOS
+BOS 讓 我 們 去 看 電 影 。 EOS
+translation: 讓 我 們 去 看 電 影 。
+
+BOS come on ! give me a chance . EOS
+BOS 来 嘛 ！ 给 我 个 机 会 。 EOS
+translation: 来 嘛 ！ 给 我 个 机 会 。
+
+BOS she is a good UNK . EOS
+BOS 她 是 一 個 很 好 的 舞 者 。 EOS
+translation: 她 是 一 個 很 好 的 舞 者 。
+
+BOS some of them seem to be too difficult . EOS
+BOS 其 中 一 些 似 乎 太 难 了 。 EOS
+translation: 他 们 看 起 来 说 什 么 好 了 。
+
+BOS my parents usually speak to each other in french , even though my mother is a native english speaker . EOS
+BOS 我 父 母 通 常 用 法 语 对 话 ， 即 使 我 母 亲 的 母 语 是 英 语 。 EOS
+translation: 我 父 母 通 常 用 法 语 对 话 ， 即 使 我 母 亲 的 母 语 是 英 语 。
+
+BOS hurry up , or you will miss the train . EOS
+BOS 快 点 ， 不 然 你 就 要 错 过 火 车 了 。 EOS
+translation: 快 点 ， 不 然 你 就 要 错 过 火 车 了 。
+<<<<<<< finished evaluate, cost 5.2245 seconds
